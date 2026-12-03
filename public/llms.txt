@@ -1,6 +1,6 @@
 # TuneCraft
 
-> TuneCraft (https://tunecraft.music) is a free personal music layer on top of YouTube. It pulls your listening from several places into one library you own (play counts, your own genre and mood tags), builds smart playlists from it, and plays songs on YouTube. It is a companion app, not a player. Made by Dizid (https://dizid.com), Marc de Ruijter.
+> TuneCraft (https://tunecraft.dizid.com) is a free personal music layer on top of YouTube. It pulls your listening from several places into one library you own (play counts, your own genre and mood tags), builds smart playlists from it, and plays songs on YouTube. It is a companion app, not a player. Made by Dizid (https://dizid.com), Marc de Ruijter.
 
 ## What it does
 - Import: YouTube playlists, a Shazam list (CSV with title and artist; from Shazam's data request at shazam.com/privacy, an old My Shazam CSV or your own) and Google Takeout YouTube watch history (watch-history.html; real titles, artists and play counts, YouTube Music plays only unless you choose all videos) land in one library. Spotify import is listed as coming soon.
@@ -13,21 +13,21 @@
 ## Account and data
 - Free. Sign in with Google.
 - Your library is yours: Settings has delete-all-data, which removes songs, connections, import history and push subscriptions.
-- Privacy policy: https://tunecraft.music/privacy
-- Terms: https://tunecraft.music/terms
+- Privacy policy: https://tunecraft.dizid.com/privacy
+- Terms: https://tunecraft.dizid.com/terms
 
 ## Guides
-Step-by-step guides, checked against each service's own help pages (index: https://tunecraft.music/blog):
-- [Export Your YouTube Music History with Google Takeout](https://tunecraft.music/blog/export-youtube-music-history-google-takeout)
-- [How to Export Your Shazam History (What Works in 2026): the old My Shazam CSV download is gone](https://tunecraft.music/blog/export-shazam-history)
-- [Last.fm vs ListenBrainz in 2026: Where to Keep Your Scrobbles](https://tunecraft.music/blog/lastfm-vs-listenbrainz)
-- [Where YouTube Music Shows Your Listening History and Stats](https://tunecraft.music/blog/youtube-music-listening-history-stats)
-- [YouTube Music Mixes and Playlists: What You Can and Cannot Set](https://tunecraft.music/blog/youtube-music-smart-playlists-mixes)
-- [Spotify to YouTube Music (and Back): What Transfers in 2026](https://tunecraft.music/blog/spotify-youtube-music-transfer)
-- [Spotify Listening History: See It, Download It, Keep It](https://tunecraft.music/blog/spotify-listening-history)
-- [Export YouTube Music Playlists and Liked Songs: What Works](https://tunecraft.music/blog/export-youtube-music-playlists-liked-songs)
-- [Apple Music Listening History: Replay, Data Copy, Scrobbling](https://tunecraft.music/blog/apple-music-listening-history)
-- [Spotify Wrapped 2026: Likely Date, What Counts, Stats Any Time](https://tunecraft.music/blog/spotify-wrapped-2026-date-stats)
+Step-by-step guides, checked against each service's own help pages (index: https://tunecraft.dizid.com/blog):
+- [Export Your YouTube Music History with Google Takeout](https://tunecraft.dizid.com/blog/export-youtube-music-history-google-takeout)
+- [How to Export Your Shazam History (What Works in 2026): the old My Shazam CSV download is gone](https://tunecraft.dizid.com/blog/export-shazam-history)
+- [Last.fm vs ListenBrainz in 2026: Where to Keep Your Scrobbles](https://tunecraft.dizid.com/blog/lastfm-vs-listenbrainz)
+- [Where YouTube Music Shows Your Listening History and Stats](https://tunecraft.dizid.com/blog/youtube-music-listening-history-stats)
+- [YouTube Music Mixes and Playlists: What You Can and Cannot Set](https://tunecraft.dizid.com/blog/youtube-music-smart-playlists-mixes)
+- [Spotify to YouTube Music (and Back): What Transfers in 2026](https://tunecraft.dizid.com/blog/spotify-youtube-music-transfer)
+- [Spotify Listening History: See It, Download It, Keep It](https://tunecraft.dizid.com/blog/spotify-listening-history)
+- [Export YouTube Music Playlists and Liked Songs: What Works](https://tunecraft.dizid.com/blog/export-youtube-music-playlists-liked-songs)
+- [Apple Music Listening History: Replay, Data Copy, Scrobbling](https://tunecraft.dizid.com/blog/apple-music-listening-history)
+- [Spotify Wrapped 2026: Likely Date, What Counts, Stats Any Time](https://tunecraft.dizid.com/blog/spotify-wrapped-2026-date-stats)
 
 ## Who it is for
 - People whose music is scattered across YouTube, Shazam and scrobbling services and who want one place that remembers what they love, without switching away from YouTube.

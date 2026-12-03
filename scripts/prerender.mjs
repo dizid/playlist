@@ -20,7 +20,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const distDir = join(root, 'dist')
 const { render, BLOG_POSTS, relatedPostsFor } = await import(pathToFileURL(join(root, 'dist-ssr', 'entry-server.js')).href)
 
-const SITE_URL = 'https://tunecraft.music'
+const SITE_URL = 'https://tunecraft.dizid.com'
 const APP_DIV = '<div id="app"></div>'
 const CANONICAL_TAG = /<link\s+rel="canonical"[^>]*>\s*/i
 

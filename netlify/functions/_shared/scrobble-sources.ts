@@ -55,7 +55,7 @@ export interface ScrobbleClient {
 
 // Kept short: a sync run must finish inside Netlify's 10s function limit
 const REQUEST_TIMEOUT_MS = 5000
-const USER_AGENT = 'TuneCraft/1.0 (https://tunecraft.music)'
+const USER_AGENT = 'TuneCraft/1.0 (https://tunecraft.dizid.com)'
 
 // ---------------------------------------------------------------------------
 // Last.fm
