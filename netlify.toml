@@ -28,8 +28,12 @@
     # Firebase Auth (redirect sign-in): apis.google.com script, identitytoolkit/securetoken
     # calls, and its helper iframe (our own /__/auth on the live site, firebaseapp.com on
     # previews). www.googleapis.com = YouTube import. img-src: any https image (Google
-    # profile pictures, YouTube thumbnails). No inline scripts (scripts/csp-hash.mjs checks).
-    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self' https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com; frame-src 'self' https://tunecraft-1aa7d.firebaseapp.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; report-uri /api/csp-report"
+    # profile pictures, YouTube thumbnails). Inline scripts only by sha256 hash
+    # (scripts/csp-hash.mjs checks): the one inline script is the GA4 gtag config in
+    # index.html (T-0722). GA4 needs googletagmanager.com for gtag.js and the
+    # google-analytics.com / analytics.google.com / googletagmanager.com hosts for its hits;
+    # gtag.js also sends each hit to www.google.com/g/collect (seen in Chromium, Dec 4 2026).
+    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self' https://apis.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com 'sha256-0nK/EhH91aKHbZllMjwLSK/BbCXxSVg5mjcO18MKuQ8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google.com; frame-src 'self' https://tunecraft-1aa7d.firebaseapp.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; report-uri /api/csp-report"
 
 # Firebase Auth handler proxy - keeps sign-in on our own domain (authDomain = tunecraft.music).
 # Without this, signInWithRedirect breaks in Chrome/Safari/Firefox because the auth helper
