@@ -3,6 +3,18 @@
 
 <head>
   <meta charset="UTF-8" />
+  <!-- Google tag (gtag.js), GA4 property TuneCraft (T-0722). Every page gets it: the
+       prerendered pages, app-shell.html and 404.html are all built from this file.
+       The inline part's sha256 hash is allowed in netlify.toml's content policy
+       (check with `node scripts/csp-hash.mjs` after a build if you edit it). -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZSZ69JG6H9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZSZ69JG6H9');
+  </script>
   <!-- Real icon files (the inline emoji below has no URL, so search engines and
        push notifications had no icon; /favicon.ico returned the app page) -->
   <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
