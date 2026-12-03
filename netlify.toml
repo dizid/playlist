@@ -44,7 +44,8 @@
   force = true
 
 # Firebase's other reserved path (/__/firebase/init.json etc.), proxied the same way so it
-# is never caught by the old-host 301s below either.
+# is never caught by the old-host 301s below either (firebaseapp.com answers 404 for it
+# today, as this site did before; the rule only keeps the path off the 301).
 [[redirects]]
   from = "/__/firebase/*"
   to = "https://tunecraft-1aa7d.firebaseapp.com/__/firebase/:splat"
