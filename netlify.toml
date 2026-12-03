@@ -31,14 +31,63 @@
     # profile pictures, YouTube thumbnails). No inline scripts (scripts/csp-hash.mjs checks).
     Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self' https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com; frame-src 'self' https://tunecraft-1aa7d.firebaseapp.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; report-uri /api/csp-report"
 
-# Firebase Auth handler proxy - keeps sign-in on our own domain (authDomain = tunecraft.music).
+# Firebase Auth handler proxy - keeps sign-in on our own domain (authDomain = the page's own
+# live host, tunecraft.dizid.com or tunecraft.music; see src/services/firebase.js).
 # Without this, signInWithRedirect breaks in Chrome/Safari/Firefox because the auth helper
 # on firebaseapp.com is third-party and its storage is partitioned (user returns signed out).
-# Must stay above the SPA fallback.
+# Must stay above the old-host 301s below (sign-in paths are never redirected, on any host)
+# and above the SPA fallback.
 [[redirects]]
   from = "/__/auth/*"
   to = "https://tunecraft-1aa7d.firebaseapp.com/__/auth/:splat"
   status = 200
+  force = true
+
+# Firebase's other reserved path (/__/firebase/init.json etc.), proxied the same way so it
+# is never caught by the old-host 301s below either.
+[[redirects]]
+  from = "/__/firebase/*"
+  to = "https://tunecraft-1aa7d.firebaseapp.com/__/firebase/:splat"
+  status = 200
+  force = true
+
+# Old hosts -> the canonical host (T-0731, Dec 2026). tunecraft.music lapses 23 Jan 2027.
+# Host-based, so they never match tunecraft.dizid.com itself (no loop), nor deploy previews
+# (deploy-preview-N--tunecraft11.netlify.app is a different host). Path and query are kept.
+[[redirects]]
+  from = "https://tunecraft.music/*"
+  to = "https://tunecraft.dizid.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://tunecraft.music/*"
+  to = "https://tunecraft.dizid.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.tunecraft.music/*"
+  to = "https://tunecraft.dizid.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.tunecraft.music/*"
+  to = "https://tunecraft.dizid.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://tunecraft11.netlify.app/*"
+  to = "https://tunecraft.dizid.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://tunecraft11.netlify.app/*"
+  to = "https://tunecraft.dizid.com/:splat"
+  status = 301
   force = true
 
 # SPA fallback, only for the app's own routes (src/router.js): the plain app shell.

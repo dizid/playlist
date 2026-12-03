@@ -148,10 +148,14 @@ export function errorResponse(message: string, status = 500) {
   )
 }
 
-// Allowed origins for CORS validation
+// Allowed origins for CORS validation. Both live hosts are listed here too, so CORS
+// doesn't depend on the ALLOWED_ORIGINS env var alone (tunecraft.music stays until it
+// lapses on 23 Jan 2027; T-0731).
 const DEFAULT_ALLOWED_ORIGINS = [
   'http://localhost:5173',
   'http://localhost:8888',
+  'https://tunecraft.dizid.com',
+  'https://tunecraft.music',
 ]
 
 export function getAllowedOrigins(): string[] {

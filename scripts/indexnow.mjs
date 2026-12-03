@@ -11,7 +11,7 @@
  * public/<KEY>.txt from the site, so the script first checks that file is live
  * (i.e. the deploy carrying it has gone out). Same setup as nomadjobs.fun, firehorse.info, wuxingzodiac.me and dizid.com.
  */
-const HOST = 'tunecraft.music'
+const HOST = 'tunecraft.dizid.com'
 const KEY = 'bbe2163d28605bfdc4b029b5af029a47'
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`
 const BATCH_SIZE = 10_000 // IndexNow's maximum per request

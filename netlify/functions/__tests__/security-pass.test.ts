@@ -54,7 +54,7 @@ const SONG_ID = '3f2504e0-4f89-41d3-9a0c-0305e82c3301'
 const JOB_ID = '9b2d7c1e-1a2b-4c3d-8e9f-001122334455'
 
 function request(method: string, path: string, body?: unknown) {
-  return new Request(`https://tunecraft.music${path}`, {
+  return new Request(`https://tunecraft.dizid.com${path}`, {
     method,
     headers: { 'Content-Type': 'application/json', Authorization: 'Bearer test' },
     body: body === undefined ? undefined : typeof body === 'string' ? body : JSON.stringify(body)

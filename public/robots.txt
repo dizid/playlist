@@ -9,4 +9,4 @@ Disallow: /settings
 Disallow: /__/
 Disallow: /.netlify/
 
-Sitemap: https://tunecraft.music/sitemap.xml
+Sitemap: https://tunecraft.dizid.com/sitemap.xml

@@ -15,7 +15,7 @@ describe('detectInAppBrowser', () => {
   })
 
   it('builds a Chrome intent link on Android only', () => {
-    expect(chromeIntentUrl('https://tunecraft.music/?ref=x', 'android')).toBe('intent://tunecraft.music/?ref=x#Intent;scheme=https;package=com.android.chrome;end')
-    expect(chromeIntentUrl('https://tunecraft.music/', 'ios')).toBeNull()
+    expect(chromeIntentUrl('https://tunecraft.dizid.com/?ref=x', 'android')).toBe('intent://tunecraft.dizid.com/?ref=x#Intent;scheme=https;package=com.android.chrome;end')
+    expect(chromeIntentUrl('https://tunecraft.dizid.com/', 'ios')).toBeNull()
   })
 })
