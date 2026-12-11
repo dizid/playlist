@@ -15,7 +15,7 @@ const CONTACT_EMAIL = 'dev@dizid.com'
       <section class="bg-zinc-900 border border-zinc-800 rounded-xl p-6">
         <h2 class="text-lg font-semibold text-white mb-2">Who we are</h2>
         <p>
-          TuneCraft (tunecraft.music) is run by Dizid Web Development. For questions or requests about your data,
+          TuneCraft (tunecraft.dizid.com) is run by Dizid Web Development. For questions or requests about your data,
           email <a :href="`mailto:${CONTACT_EMAIL}`" class="text-indigo-400 hover:text-indigo-300">{{ CONTACT_EMAIL }}</a>.
         </p>
       </section>

@@ -13,7 +13,7 @@ const CONTACT_EMAIL = 'dev@dizid.com'
     <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-6 text-zinc-400 leading-relaxed">
       <ol class="list-decimal pl-5 space-y-3">
         <li>
-          TuneCraft (tunecraft.music) is a personal tool to organise your music taste, run by Dizid Web Development.
+          TuneCraft (tunecraft.dizid.com) is a personal tool to organise your music taste, run by Dizid Web Development.
           It is currently free.
         </li>
         <li>

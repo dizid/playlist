@@ -809,7 +809,7 @@ function dismissActiveJob() {
                 : 'Give TuneCraft read-only access to your YouTube playlists and liked videos.' }}
             </p>
             <p class="text-xs text-zinc-500 mb-4">
-              Google may show "Google hasn't verified this app". To continue, tap Advanced, then Go to tunecraft.music.
+              Google may show "Google hasn't verified this app". To continue, tap Advanced, then Go to tunecraft.dizid.com.
             </p>
             <button
               @click="auth.connectYouTube"
