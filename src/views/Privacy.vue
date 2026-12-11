@@ -1,7 +1,7 @@
 <script setup>
 // Privacy policy (public page). Also the data-deletion instructions URL for
 // Facebook Login (#delete-your-data) and the privacy URL for Google/X app settings.
-const LAST_UPDATED = '3 November 2026'
+const LAST_UPDATED = '11 December 2026'
 const CONTACT_EMAIL = 'dev@dizid.com'
 </script>
 
@@ -54,8 +54,10 @@ const CONTACT_EMAIL = 'dev@dizid.com'
         <p class="mb-3">
           Only to run TuneCraft for you: building your library and smart playlists, syncing your plays and sending the
           notifications you asked for. We show no ads, sell no data and share nothing with advertisers or data brokers.
-          TuneCraft uses no tracking or advertising cookies; your browser's storage only keeps you signed in and
-          remembers your YouTube connection.
+          TuneCraft uses no advertising cookies. Your browser's storage keeps you signed in and remembers your YouTube
+          connection, and Google Analytics 4 (GA4) may set analytics cookies (such as _ga) to give us aggregated site
+          statistics. You can block or delete these in your browser settings, or opt out with the
+          <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener" class="text-indigo-400 hover:text-indigo-300">Google Analytics opt-out add-on</a>.
         </p>
         <p>
           TuneCraft's use and transfer of information received from Google APIs adheres to the
@@ -69,6 +71,7 @@ const CONTACT_EMAIL = 'dev@dizid.com'
         <h2 class="text-lg font-semibold text-white mb-2">Services that process your data for us</h2>
         <ul class="list-disc pl-5 space-y-1">
           <li>Google Firebase: sign-in</li>
+          <li>Google Analytics 4: aggregated site statistics (may set analytics cookies)</li>
           <li>Netlify: website hosting and server functions</li>
           <li>Neon: database (servers in Singapore)</li>
           <li>Resend: notification emails</li>
