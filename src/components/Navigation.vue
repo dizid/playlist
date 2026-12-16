@@ -87,14 +87,24 @@ watch(isDrawerOpen, async (open) => {
   }
 })
 
+// Phone Back/Forward while the drawer is open: the page changes, so the drawer closes too.
+// Before, it stayed open over the new page. Taps on drawer links already close it. popstate,
+// not a route watch: a route watch also fires when the first navigation after load finishes,
+// which would close a drawer opened while the page was still loading. (T-0636 round 8)
+function handlePopState() {
+  closeDrawer()
+}
+
 onMounted(() => {
   document.addEventListener('keydown', handleEscape)
   document.addEventListener('keydown', handleFocusTrap)
+  window.addEventListener('popstate', handlePopState)
 })
 
 onUnmounted(() => {
   document.removeEventListener('keydown', handleEscape)
   document.removeEventListener('keydown', handleFocusTrap)
+  window.removeEventListener('popstate', handlePopState)
 })
 </script>
 
