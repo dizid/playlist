@@ -25,7 +25,7 @@ onMounted(() => {
   <article v-if="post" class="max-w-3xl mx-auto px-4 py-10 md:py-16">
     <a href="/blog" class="inline-block py-1 -my-1 text-sm text-indigo-400 hover:text-indigo-300">&larr; Guides</a>
     <h1 class="text-3xl md:text-4xl font-bold text-white mt-4 mb-3 leading-tight">{{ post.title }}</h1>
-    <p class="text-sm text-zinc-500 mb-8">
+    <p class="text-sm text-zinc-450 mb-8">
       <time :datetime="post.date">{{ formatPostDate(post.date) }}</time> · {{ post.readingMinutes }} min read ·
       facts checked {{ formatPostDate(post.checked) }}
     </p>
@@ -61,7 +61,7 @@ onMounted(() => {
       </ul>
     </section>
 
-    <p class="text-xs text-zinc-500 mt-10">
+    <p class="text-xs text-zinc-450 mt-10">
       <router-link to="/privacy" class="hover:text-zinc-300">Privacy</router-link>
       <span class="mx-2" aria-hidden="true">·</span>
       <router-link to="/terms" class="hover:text-zinc-300">Terms</router-link>

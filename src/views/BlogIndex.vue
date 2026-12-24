@@ -22,14 +22,14 @@ import { BLOG_POSTS, formatPostDate } from '../content/posts'
         <h2 class="text-lg font-semibold mb-1">
           <a :href="`/blog/${post.slug}`" class="text-white hover:text-indigo-300">{{ post.title }}</a>
         </h2>
-        <p class="text-sm text-zinc-500 mb-2">
+        <p class="text-sm text-zinc-450 mb-2">
           <time :datetime="post.date">{{ formatPostDate(post.date) }}</time> · {{ post.readingMinutes }} min read
         </p>
         <p class="text-zinc-400 leading-relaxed">{{ post.description }}</p>
       </li>
     </ul>
 
-    <p class="text-xs text-zinc-500 mt-10">
+    <p class="text-xs text-zinc-450 mt-10">
       <router-link to="/privacy" class="hover:text-zinc-300">Privacy</router-link>
       <span class="mx-2" aria-hidden="true">·</span>
       <router-link to="/terms" class="hover:text-zinc-300">Terms</router-link>
