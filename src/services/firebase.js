@@ -4,17 +4,19 @@
 import { initializeApp } from 'firebase/app'
 import { getAuth, GoogleAuthProvider, GithubAuthProvider, FacebookAuthProvider, TwitterAuthProvider } from 'firebase/auth'
 
-// On the live site, run the sign-in helper from our own domain (proxied to firebaseapp.com
+// On the live sites, run the sign-in helper from our own domain (proxied to firebaseapp.com
 // via /__/auth/* in netlify.toml). With the firebaseapp.com helper, browsers that partition
 // third-party storage (Chrome, Safari, Firefox) send the user back signed out after Google.
-// Needs https://tunecraft.music/__/auth/handler as an authorized redirect URI on the Google
-// OAuth client. Localhost and Netlify preview URLs keep the default helper domain.
-const PRODUCTION_HOST = 'tunecraft.music'
-const isProductionHost = typeof window !== 'undefined' && window.location.hostname === PRODUCTION_HOST
+// Every host listed here needs https://<host>/__/auth/handler as an authorized redirect URI
+// on the Google OAuth client (both registered, checked Dec 31 2026). Localhost and Netlify
+// preview URLs keep the default helper domain.
+const PRODUCTION_HOSTS = ['tunecraft.music', 'tunecraft.dizid.com']
+const currentHost = typeof window !== 'undefined' ? window.location.hostname : ''
+const isProductionHost = PRODUCTION_HOSTS.includes(currentHost)
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: isProductionHost ? PRODUCTION_HOST : import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  authDomain: isProductionHost ? currentHost : import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
   projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
   storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
   messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
