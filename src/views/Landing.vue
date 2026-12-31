@@ -222,6 +222,14 @@ onMounted(async () => {
       </div>
     </div>
 
+    <!-- What is TuneCraft? (plain factual intro, T-1079) -->
+    <div class="border-t border-zinc-800 py-12 md:py-16 px-4">
+      <div class="max-w-2xl mx-auto text-center">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">What is TuneCraft?</h2>
+        <p class="text-zinc-400 leading-relaxed">TuneCraft is a personal music library that plays your music on YouTube. Import YouTube playlists, Shazam history and Google Takeout files, or connect Last.fm or ListenBrainz to sync your plays. Give songs your own genre and mood tags, filter them in Discover, and let smart playlists build themselves from what you listen to.</p>
+      </div>
+    </div>
+
     <!-- Features -->
     <div class="border-t border-zinc-800 py-16 md:py-20 px-4">
       <div class="max-w-4xl mx-auto">
