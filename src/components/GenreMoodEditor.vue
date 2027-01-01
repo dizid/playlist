@@ -109,6 +109,10 @@ useDialogFocus(panel, cancel)
           :src="song.thumbnail"
           :alt="song.title"
           class="w-12 h-12 rounded object-cover"
+          width="48"
+          height="48"
+          loading="lazy"
+          decoding="async"
         />
         <div class="min-w-0 flex-1">
           <p class="text-white font-medium truncate">{{ song.title }}</p>

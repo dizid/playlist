@@ -143,6 +143,8 @@ onUnmounted(() => {
             :src="auth.userPicture"
             :alt="auth.userName"
             class="w-10 h-10 rounded-full"
+            width="40"
+            height="40"
           />
           <div class="flex-1 min-w-0">
             <p class="text-sm font-medium text-white truncate">{{ auth.userName }}</p>
@@ -244,6 +246,8 @@ onUnmounted(() => {
               :src="auth.userPicture"
               :alt="auth.userName"
               class="w-10 h-10 rounded-full"
+              width="40"
+              height="40"
             />
             <div class="flex-1 min-w-0">
               <p class="text-sm font-medium text-white truncate">{{ auth.userName }}</p>

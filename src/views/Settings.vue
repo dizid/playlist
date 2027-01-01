@@ -134,6 +134,8 @@ async function confirmDelete() {
           :src="auth.userPicture"
           :alt="auth.userName"
           class="w-16 h-16 rounded-full"
+          width="64"
+          height="64"
         />
         <div class="min-w-0">
           <p class="font-medium text-white break-words">{{ auth.userName }}</p>

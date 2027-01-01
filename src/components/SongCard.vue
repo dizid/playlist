@@ -62,6 +62,10 @@ async function logPlayEvent() {
       :src="song.thumbnail"
       :alt="song.title"
       class="w-14 h-14 rounded object-cover cursor-pointer hover:opacity-80"
+      width="56"
+      height="56"
+      loading="lazy"
+      decoding="async"
       @click="playOnYouTube"
     />
     <div v-else class="w-14 h-14 bg-zinc-800 rounded flex items-center justify-center" aria-hidden="true">
