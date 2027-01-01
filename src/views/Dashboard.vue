@@ -287,6 +287,10 @@ const quickActions = computed(() => {
               :src="song.thumbnail"
               :alt="song.title"
               class="w-12 h-12 rounded object-cover"
+              width="48"
+              height="48"
+              loading="lazy"
+              decoding="async"
             />
             <div class="flex-1 min-w-0">
               <p class="font-medium text-white truncate">{{ song.title }}</p>
